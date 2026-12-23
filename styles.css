@@ -530,6 +530,7 @@ h3 {
 .tile-ico.x { background: #020617; }
 .tile-ico.gm { background: linear-gradient(135deg, #6366f1, #8b5cf6); }
 .tile-ico.mail { background: #2563eb; }
+.tile-ico.tel { background: linear-gradient(135deg, #10b981, #059669); }
 
 /* Layouts */
 .split-grid {
