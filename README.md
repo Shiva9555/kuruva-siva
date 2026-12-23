@@ -6,7 +6,7 @@ Kurnool, Andhra Pradesh, India
 **Live Website:** https://shiva9555.github.io/kuruva-siva/
 
 ## Education
-- **M.Tech in Computer Science** (2026–2028, Expected)
+- **M.Tech in Computer Science (CSE)** (2026–2028, Expected) — St. Johns College of Engineering & Technology (Autonomous), Yemmiganur, Kurnool, JNTU Anantapur
 - **B.Tech — Computer Science (Data Science)** (2022–2026) — St. Johns College of Engineering & Technology, JNTU Anantapur (First Class with Distinction, 70.83%)
 - **Intermediate (Class XII)** (2022) — Andhra Pradesh Open School Society (APOSS), Amaravati • Krishnaveni Vocational Junior College, Kurnool
 - **SSC (Class X)** (2018) — Board of Secondary Education, Andhra Pradesh • Sri Chaitanya E.M. High School, Kurnool (GPA 9.0 / 10)
