@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shiva9555.github.io/kuruva-siva/sitemap.xml
