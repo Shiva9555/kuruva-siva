@@ -1,9 +1,15 @@
 # Kuruva Siva — Official Portfolio (v2)
 
-M.Tech in Computer Science (Pursuing) | B.Tech CSE (Data Science, 2026)  
-Kothakota, C. Belagal Mandal, Kurnool District, Andhra Pradesh, India
+M.Tech in Computer Science (2026–2028) | B.Tech CSE (Data Science, 2026)  
+Kurnool, Andhra Pradesh, India
 
 **Live Website:** https://shiva9555.github.io/kuruva-siva/
+
+## Education
+- **M.Tech in Computer Science** (2026–2028, Expected)
+- **B.Tech — Computer Science (Data Science)** (2022–2026) — St. Johns College of Engineering & Technology, JNTU Anantapur (First Class with Distinction, 70.83%)
+- **Intermediate (Class XII)** (2022) — Andhra Pradesh Open School Society (APOSS), Amaravati • Krishnaveni Vocational Junior College, Kurnool
+- **SSC (Class X)** (2018) — Board of Secondary Education, Andhra Pradesh • Sri Chaitanya E.M. High School, Kurnool (GPA 9.0 / 10)
 
 ## Highlights
 - **Published Research (IJIRT, Feb 2026):** *A Improving Ad Click Fraud Detection Through Machine Learning and Deep Learning Models* (98.99% accuracy, Reg. ID 193094) — https://ijirt.org/article?manuscript=193094
