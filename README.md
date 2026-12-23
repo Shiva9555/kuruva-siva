@@ -1,4 +1,4 @@
-# Kuruva Siva — Official Portfolio
+# Kuruva Siva — Official Portfolio (v2)
 
 M.Tech in Computer Science (Pursuing) | B.Tech CSE (Data Science, 2026)  
 Kothakota, C. Belagal Mandal, Kurnool District, Andhra Pradesh, India
@@ -7,7 +7,5 @@ Kothakota, C. Belagal Mandal, Kurnool District, Andhra Pradesh, India
 
 ## Highlights
 - **Published Research (IJIRT, Feb 2026):** *A Improving Ad Click Fraud Detection Through Machine Learning and Deep Learning Models* (98.99% accuracy, Reg. ID 193094) — https://ijirt.org/article?manuscript=193094
-- **ISRO / IIRS Certificates of Merit (Grade A, 100% Attendance):** Remote Sensing/GIS/GNSS & Geocomputation
-- **Internships & Training:** SmartBridge × APSCHE (240 hrs), DataMites, Codveda Technologies, AMDOX Technologies, Skill DZire, Edu Versity
-- **Additional Credentials:** IBM SkillsBuild, Cisco CCNA (ITN & SRWE), Cisco IoT, AI For Techies, be10X
-- **Official Links:** [LinkedIn](https://www.linkedin.com/in/kuruva-siva-807b10451) · [GitHub](https://github.com/Shiva9555) · [YouTube](https://www.youtube.com/@KuruvaSiva-n6o) · [Instagram](https://www.instagram.com/ivanashi9555) · [X](https://x.com/shig4cdt5vdjm6v) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
+- **20 Verified Credentials:** 3× ISRO/IIRS, NASSCOM FutureSkills Prime (81/100), NPTEL Elite (IIT Kharagpur, 70%), SmartBridge × APSCHE (240 hrs), Codveda, AMDOX (Internship & Training), SkillDzire × AICTE, Edu-versity × SunAmps (Internship & Training), IBM SkillsBuild, AI For Techies, be10X, and 4× Cisco NetAcad
+- **Official Links:** [Instagram (@classic_rider_x)](https://www.instagram.com/classic_rider_x) · [LinkedIn](https://www.linkedin.com/in/kuruva-siva-807b10451) · [GitHub (@Shiva9555)](https://github.com/Shiva9555) · [YouTube (@KuruvaSiva-n6o)](https://www.youtube.com/@KuruvaSiva-n6o) · [X](https://x.com/shig4cdt5vdjm6v) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
