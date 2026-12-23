@@ -949,3 +949,53 @@ body.light .cat-badge.tech { color: #4338ca; }
     padding: 22px;
   }
 }
+
+/* Upgraded 6-Card Technical Skills Toolbox */
+.skills-bento {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.skill-card {
+  padding: 20px 22px;
+}
+
+.skill-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-glow);
+}
+
+.skill-label {
+  display: inline-block;
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-3);
+  margin-bottom: 4px;
+}
+
+.skill-card h3 {
+  font-size: 1.02rem;
+}
+
+.edu-list {
+  gap: 11px;
+}
+
+.edu-item {
+  padding: 13px 16px;
+}
+
+@media (max-width: 980px) {
+  .skills-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 580px) {
+  .skills-bento {
+    grid-template-columns: 1fr;
+  }
+}
