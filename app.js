@@ -4,7 +4,9 @@
   const qrImage = document.getElementById('qrImage');
   const qrError = document.getElementById('qrError');
   const downloadQrBtn = document.getElementById('downloadQrBtn');
-  const certModal = document.getElementById('certModal');
+  const lightboxModal = document.getElementById('lightboxModal');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxTitle = document.getElementById('lightboxTitle');
   const themeToggleBtn = document.getElementById('themeToggleBtn');
   const themeIconSun = document.getElementById('themeIconSun');
   const themeIconMoon = document.getElementById('themeIconMoon');
@@ -41,8 +43,8 @@
     if (navigator.share) {
       try {
         await navigator.share({
-          title: 'Kuruva Siva — Data Science, AI & Machine Learning',
-          text: 'Check out Kuruva Siva’s official profile, IJIRT 2026 research, projects, and social links.',
+          title: 'Kuruva Siva — M.Tech (Computer Science) | AI, ML & Data Science',
+          text: 'Official portfolio of Kuruva Siva — IJIRT 2026 published researcher with 20 verified credentials.',
           url,
         });
         return;
@@ -78,26 +80,45 @@
     if (e.target === qrModal) qrModal.classList.add('hidden');
   });
 
-  function openCert() {
-    certModal.classList.remove('hidden');
-  }
-  document.getElementById('viewCertBtn').addEventListener('click', openCert);
-  document.getElementById('certThumbBtn').addEventListener('click', openCert);
-  document.getElementById('closeCertBtn').addEventListener('click', () => certModal.classList.add('hidden'));
-  certModal.addEventListener('click', (e) => {
-    if (e.target === certModal) certModal.classList.add('hidden');
+  // Reusable Lightbox for IJIRT & Edu-versity JPG Certificates
+  document.querySelectorAll('[data-lightbox]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      lightboxImg.src = trigger.getAttribute('data-lightbox');
+      lightboxTitle.textContent = trigger.getAttribute('data-title') || 'Certificate Preview';
+      lightboxModal.classList.remove('hidden');
+    });
+  });
+
+  document.getElementById('closeLightboxBtn').addEventListener('click', () => lightboxModal.classList.add('hidden'));
+  lightboxModal.addEventListener('click', (e) => {
+    if (e.target === lightboxModal) lightboxModal.classList.add('hidden');
   });
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       qrModal.classList.add('hidden');
-      certModal.classList.add('hidden');
+      lightboxModal.classList.add('hidden');
     }
   });
 
+  // Theme Toggle (default dark obsidian; click to switch light studio)
   themeToggleBtn.addEventListener('click', () => {
-    const isDark = document.body.classList.toggle('dark');
-    themeIconSun.classList.toggle('hidden', isDark);
-    themeIconMoon.classList.toggle('hidden', !isDark);
+    const isLight = document.body.classList.toggle('light');
+    themeIconSun.classList.toggle('hidden', isLight);
+    themeIconMoon.classList.toggle('hidden', !isLight);
+  });
+
+  // Interactive Certificate Category Filter
+  const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+  const certTiles = Array.from(document.querySelectorAll('.cert-tile'));
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const filter = btn.getAttribute('data-filter');
+      filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
+      certTiles.forEach((tile) => {
+        const match = filter === 'all' || tile.getAttribute('data-cat') === filter;
+        tile.classList.toggle('hidden', !match);
+      });
+    });
   });
 })();
