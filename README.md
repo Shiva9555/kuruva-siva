@@ -1,21 +1,31 @@
-# Kuruva Siva — Official Portfolio (v2)
+# Kuruva Siva — Official Portfolio
 
-M.Tech in Computer Science (2026–2028) | B.Tech CSE (Data Science, 2026)  
+**Open to Full-Time Roles • Immediate Joiner**  
+M.Tech in Computer Science (2026–2028) | B.Tech CSE (Data Science, 2026 — First Class with Distinction)  
 St. Johns College of Engineering & Technology (Autonomous), JNTU Anantapur  
-📍 Kurnool, Andhra Pradesh, India | 📞 [+91 6302823022](tel:+916302823022) | ✉️ [Kuruvasiva1310@gmail.com](mailto:Kuruvasiva1310@gmail.com)
+📍 Kurnool, Andhra Pradesh, India · 📞 [+91 6302823022](tel:+916302823022) · ✉️ [Kuruvasiva1310@gmail.com](mailto:Kuruvasiva1310@gmail.com)
 
-**Live Website:** https://shiva9555.github.io/kuruva-siva/
+🌐 **Live Portfolio:** https://shiva9555.github.io/kuruva-siva/  
+📄 **Resume PDF:** https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_Resume.pdf
+
+## Published Research (IJIRT 2026)
+- **Improving Ad Click Fraud Detection Through Machine Learning and Deep Learning Models** (Vol. 12 Issue 9, pp. 3654–3660, **98.99% accuracy**, Reg. ID 193094) — https://ijirt.org/article?manuscript=193094
+
+## Featured Projects (All 12 Linked)
+- 🚀 **[Twiggy Genie (AI / MCP Server)](https://twiggy-genie-z17c.onrender.com/)** — Live Demo · [GitHub Repo](https://github.com/Shiva9555/twiggy-genie)
+- [Ad Click Fraud Detection](https://github.com/Shiva9555/Ad_Click_Fraud_Detection_Using_Machine_Learning_and_Deep-_Learning_Algorithm) (XGBoost, IJIRT 2026)
+- [HematoVision](https://github.com/Shiva9555/HematoVision-Advanced-Blood-Cell-Classification-Using-Transfer-Learning) (MobileNetV2/VGG16/ResNet50, Flask, React)
+- [NeuroCipher — Exposys Data Labs](https://github.com/Shiva9555/-NeuroCipher-Secure-Messenger---EXPOSYS-DATA-LABS) (AES-256-GCM, RSA-2048, 3FA ML)
+- [Cognifyz Dashboard](https://github.com/Shiva9555/Cognifyz-Restaurant-Insights-Dashboard-) · [Amdox Enterprise Suite](https://github.com/Shiva9555/-Amdox-Technology---Enterprise-Platform) · [Codveda Python Suite](https://github.com/Shiva9555/python-development-codveda-) · [Interactive Wall Calendar](https://github.com/Shiva9555/Interactive-Wall-Calendar--SWE-SUMMER-INTERN-ROLE) · [Supply Chain Optimization](https://github.com/Shiva9555/SUPPLY-CHAIN-OPTIMAZITION) · [COVID-19 Dashboard](https://github.com/Shiva9555/covid-19-2)
 
 ## Education
-- **M.Tech in Computer Science (CSE)** (2026–2028, Expected) — St. Johns College of Engineering & Technology (Autonomous), Yemmiganur, Kurnool, JNTU Anantapur
-- **B.Tech — Computer Science (Data Science)** (2022–2026) — St. Johns College of Engineering & Technology (Autonomous), JNTU Anantapur (First Class with Distinction, 70.83%)
-- **Intermediate (Class XII)** (2022) — Andhra Pradesh Open School Society (APOSS), Amaravati • Krishnaveni Vocational Junior College, Kurnool
-- **SSC (Class X)** (2018) — Board of Secondary Education, Andhra Pradesh • Sri Chaitanya E.M. High School, Kurnool (GPA 9.0 / 10)
+- **M.Tech in Computer Science (CSE)** (2026–2028, Expected) — St. Johns College of Engineering & Technology (Autonomous), JNTUA
+- **B.Tech — Computer Science (Data Science)** (2022–2026) — St. Johns College of Engineering & Technology (Autonomous), JNTUA *(First Class with Distinction, 70.83%)*
+- **Intermediate (Class XII)** (2022) — APOSS Amaravati • Krishnaveni Vocational Junior College, Kurnool
+- **SSC (Class X)** (2018) — Board of Secondary Education, AP • Sri Chaitanya E.M. High School, Kurnool *(GPA 9.0 / 10)*
 
-## Research & Credentials
-- **Published Research (IJIRT, Feb 2026):** *A Improving Ad Click Fraud Detection Through Machine Learning and Deep Learning Models* (Vol. 12 Issue 9, pp. 3654–3660, 98.99% accuracy, Reg. ID 193094) — https://ijirt.org/article?manuscript=193094
-- **20 Verified Credentials:** 3× ISRO/IIRS, NASSCOM FutureSkills Prime (81/100), NPTEL Elite (IIT Kharagpur, 70%), SmartBridge × APSCHE (240 hrs), Codveda, AMDOX (Internship & Training), SkillDzire × AICTE, Edu-versity × SunAmps (Internship & Training), IBM SkillsBuild, AI For Techies, be10X, and 4× Cisco NetAcad
-- **Additional Certifications:** IBM Data Science Professional (Coursera, 2024), Google Data Analytics (Coursera, 2024), DataMites AI/ML Training (2026)
+## Credentials & Internships (20 Verified)
+3× ISRO/IIRS · NASSCOM FutureSkills Prime (81/100) · NPTEL Elite (IIT Kharagpur, 70%) · SmartBridge × APSCHE (240 hrs) · DataMites · Exposys Data Labs · Cognifyz Technologies · Codveda Technologies · AMDOX Technologies · SkillDzire × AICTE · Edu-versity × SunAmps · IBM SkillsBuild · IBM Data Science (Coursera) · Google Data Analytics (Coursera) · Cisco CCNA (ITN & SRWE) & IoT
 
-## Official Links
+## Connect
 [Instagram (@classic_rider_x)](https://www.instagram.com/classic_rider_x) · [LinkedIn](https://www.linkedin.com/in/kuruva-siva-807b10451) · [GitHub (@Shiva9555)](https://github.com/Shiva9555) · [YouTube (@KuruvaSiva-n6o)](https://www.youtube.com/@KuruvaSiva-n6o) · [X](https://x.com/shig4cdt5vdjm6v) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
