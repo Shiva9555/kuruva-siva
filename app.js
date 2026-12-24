@@ -56,12 +56,10 @@
   }
 
   function openQr() {
-    const url = window.location.href.split('#')[0];
-    const qrApi = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=6&data=${encodeURIComponent(url)}`;
     qrError.classList.add('hidden');
     qrImage.classList.remove('hidden');
-    qrImage.src = qrApi;
-    downloadQrBtn.href = qrApi;
+    qrImage.src = './assets/kuruva-siva-qr.png';
+    downloadQrBtn.href = './assets/kuruva-siva-qr.png';
     qrModal.classList.remove('hidden');
   }
 
