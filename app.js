@@ -80,7 +80,11 @@
 
   // Reusable Lightbox for IJIRT & Edu-versity JPG Certificates
   document.querySelectorAll('[data-lightbox]').forEach((trigger) => {
-    trigger.addEventListener('click', () => {
+    trigger.addEventListener('click', (e) => {
+      if (trigger.tagName === 'A' && (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0)) {
+        return;
+      }
+      e.preventDefault();
       lightboxImg.src = trigger.getAttribute('data-lightbox');
       lightboxTitle.textContent = trigger.getAttribute('data-title') || 'Certificate Preview';
       lightboxModal.classList.remove('hidden');
