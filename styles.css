@@ -1201,3 +1201,52 @@ body.light .metric-pill {
     grid-template-columns: 1fr;
   }
 }
+
+/* Balanced About / Education & Recruiter Hero Badge */
+.mini-cta-gh {
+  background: linear-gradient(135deg, #2563eb, #0284c7);
+}
+
+.about-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.focus-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.focus-box {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(148, 163, 184, 0.06);
+  border: 1px solid var(--border);
+}
+
+.focus-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.focus-box p {
+  margin: 0 !important;
+  font-size: 0.85rem !important;
+  color: var(--text-muted) !important;
+}
+
+.compact-tags {
+  margin-top: 6px !important;
+}
+
+.split-grid {
+  align-items: stretch;
+}
