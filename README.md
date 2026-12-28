@@ -24,8 +24,8 @@ St. Johns College of Engineering & Technology (Autonomous), JNTU Anantapur
 - **Intermediate (Class XII)** (2022) — APOSS Amaravati • Krishnaveni Vocational Junior College, Kurnool
 - **SSC (Class X)** (2018) — Board of Secondary Education, AP • Sri Chaitanya E.M. High School, Kurnool *(GPA 9.0 / 10)*
 
-## Credentials & Internships (20 Verified)
-3× ISRO/IIRS · NASSCOM FutureSkills Prime (81/100) · NPTEL Elite (IIT Kharagpur, 70%) · SmartBridge × APSCHE (240 hrs) · DataMites · Exposys Data Labs · Cognifyz Technologies · Codveda Technologies · AMDOX Technologies · SkillDzire × AICTE · Edu-versity × SunAmps · IBM SkillsBuild · IBM Data Science (Coursera) · Google Data Analytics (Coursera) · Cisco CCNA (ITN & SRWE) & IoT
+## Credentials & Internships (22 Verified)
+**2× NASSCOM FutureSkills Prime GOLD × DataMites** (Data Science for Beginners **98/100** `FSP/2026/12/10664439` · Artificial Intelligence Engineer AIE **85/100** `FSP/2026/12/10664307`) · NASSCOM Experiential Learning (81/100) · 3× ISRO/IIRS · NPTEL Elite (IIT Kharagpur, 70%) · SmartBridge × APSCHE (240 hrs) · DataMites · Exposys Data Labs · Cognifyz Technologies · Codveda Technologies · AMDOX Technologies · SkillDzire × AICTE · Edu-versity × SunAmps · IBM SkillsBuild · IBM Data Science (Coursera) · Google Data Analytics (Coursera) · Cisco CCNA (ITN & SRWE) & IoT
 
 ## Connect
 [Instagram (@classic_rider_x)](https://www.instagram.com/classic_rider_x) · [LinkedIn](https://www.linkedin.com/in/kuruva-siva-807b10451) · [GitHub (@Shiva9555)](https://github.com/Shiva9555) · [YouTube (@KuruvaSiva-n6o)](https://www.youtube.com/@KuruvaSiva-n6o) · [X](https://x.com/shig4cdt5vdjm6v) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
