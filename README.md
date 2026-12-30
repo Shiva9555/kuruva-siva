@@ -6,7 +6,7 @@ St. Johns College of Engineering & Technology (Autonomous), JNTU Anantapur
 📍 Kurnool, Andhra Pradesh, India · 📞 [+91 6302823022](tel:+916302823022) · ✉️ [kuruvasiva1310@gmail.com](mailto:kuruvasiva1310@gmail.com)
 
 🌐 **Live Portfolio:** https://shiva9555.github.io/kuruva-siva/  
-📄 **Resume PDF:** https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_AI_ML_Engineer_Resume.pdf
+📄 **Resume PDF:** https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_Resume_All_Certificates.pdf
 
 ## Published Research (IJIRT 2026)
 - **Improving Ad Click Fraud Detection Through Machine Learning and Deep Learning Models** (Vol. 12 Issue 9, pp. 3654–3660, **98.99% accuracy**, Reg. ID 193094) — https://ijirt.org/article?manuscript=193094
