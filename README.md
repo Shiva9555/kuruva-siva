@@ -29,3 +29,5 @@ St. Johns College of Engineering & Technology (Autonomous), JNTU Anantapur
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/kuruva-siva/) · [GitHub (@Shiva9555)](https://github.com/Shiva9555) · [YouTube (@KuruvaSivaDataScience)](https://youtube.com/@KuruvaSivaDataScience) · [Instagram (@datascienceskuruvasiva)](https://instagram.com/datascienceskuruvasiva) · [X (@datasciencesiva)](https://x.com/datasciencesiva) · [Facebook](https://facebook.com/profile.php?id=61598116626157) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
+
+[ORCID](https://orcid.org/0009-0009-2055-0994) · [IEEE Xplore](https://ieeexplore.ieee.org/author/805070342135033) · [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/KuruvaSiva1227658)
