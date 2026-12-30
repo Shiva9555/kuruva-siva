@@ -9,7 +9,7 @@ St. Johns College of Engineering & Technology (Autonomous), JNTU Anantapur
 📄 **Resume PDF:** https://shiva9555.github.io/kuruva-siva/assets/Kuruva_siva_aspring_data_scients.pdf
 
 ## Published Research (IJIRT 2026)
-- **Improving Ad Click Fraud Detection Through Machine Learning and Deep Learning Models** (Vol. 12 Issue 9, pp. 3654–3660, **98.99% accuracy**, Reg. ID 193094) — https://ijirt.org/article?manuscript=193094
+- **Improving Ad Click Fraud Detection Through Machine Learning and Deep Learning Models** (Vol. 12 Issue 9, pp. 3654–3660, **98.99% accuracy**, Reg. ID 193094) — https://ijirt.org/Article?manuscript=193094  **Citation:** K. Veerendra kumar, M. Sai Kiran, Kuruva Siva, M. Sathish Kumar, and S. Mahammad Arif (2026). "Improving Ad Click Fraud Detection Through Machine Learning and Deep Learning Models." *International Journal of Innovative Research in Technology (IJIRT)*, 12(9), 3654–3660. [https://ijirt.org/Article?manuscript=193094](https://ijirt.org/Article?manuscript=193094)
 
 ## Featured Projects (All 12 Linked)
 - 🚀 **[Twiggy Genie (AI / MCP Server)](https://twiggy-genie-z17c.onrender.com/)** — Live Demo · [GitHub Repo](https://github.com/Shiva9555/twiggy-genie)
