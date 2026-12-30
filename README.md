@@ -3,7 +3,7 @@
 **Open to Full-Time Roles • Immediate Joiner**  
 M.Tech in Computer Science (2026–2028) | B.Tech CSE (Data Science, 2026 — First Class with Distinction)  
 St. Johns College of Engineering & Technology (Autonomous), JNTU Anantapur  
-📍 Kurnool, Andhra Pradesh, India · 📞 [+91 6302823022](tel:+916302823022) · ✉️ [Kuruvasiva1310@gmail.com](mailto:Kuruvasiva1310@gmail.com)
+📍 Kurnool, Andhra Pradesh, India · 📞 [+91 6302823022](tel:+916302823022) · ✉️ [kuruvasiva1310@gmail.com](mailto:kuruvasiva1310@gmail.com)
 
 🌐 **Live Portfolio:** https://shiva9555.github.io/kuruva-siva/  
 📄 **Resume PDF:** https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_Resume.pdf
@@ -28,4 +28,4 @@ St. Johns College of Engineering & Technology (Autonomous), JNTU Anantapur
 **2× NASSCOM FutureSkills Prime GOLD × DataMites** (Data Science for Beginners **98/100** `FSP/2026/12/10664439` · Artificial Intelligence Engineer AIE **85/100** `FSP/2026/12/10664307`) · NASSCOM Experiential Learning (81/100) · 3× ISRO/IIRS · NPTEL Elite (IIT Kharagpur, 70%) · SmartBridge × APSCHE (240 hrs) · DataMites · Exposys Data Labs · Cognifyz Technologies · Codveda Technologies · AMDOX Technologies · SkillDzire × AICTE · Edu-versity × SunAmps · IBM SkillsBuild · IBM Data Science (Coursera) · Google Data Analytics (Coursera) · Cisco CCNA (ITN & SRWE) & IoT
 
 ## Connect
-[Instagram (@datascienceskuruvasiva)](https://www.instagram.com/datascienceskuruvasiva) · [LinkedIn](https://www.linkedin.com/in/kuruva-siva-807b10451) · [GitHub (@Shiva9555)](https://github.com/Shiva9555) · [YouTube (@KuruvaSivaDataScience)](https://www.youtube.com/@KuruvaSivaDataScience) · [X](https://x.com/datasciencesiva) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
+[LinkedIn](https://www.linkedin.com/in/kuruva-siva/) · [GitHub (@Shiva9555)](https://github.com/Shiva9555) · [YouTube (@KuruvaSivaDataScience)](https://youtube.com/@KuruvaSivaDataScience) · [Instagram (@datascienceskuruvasiva)](https://instagram.com/datascienceskuruvasiva) · [X (@datasciencesiva)](https://x.com/datasciencesiva) · [Facebook](https://facebook.com/profile.php?id=61598116626157) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
