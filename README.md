@@ -24,8 +24,8 @@ St. Johns College of Engineering & Technology (Autonomous), JNTU Anantapur
 - **Intermediate (Class XII)** (2022) — APOSS Amaravati • Krishnaveni Vocational Junior College, Kurnool
 - **SSC (Class X)** (2018) — Board of Secondary Education, AP • Sri Chaitanya E.M. High School, Kurnool *(GPA 9.0 / 10)*
 
-## Credentials & Internships (22 Verified)
-**2× NASSCOM FutureSkills Prime GOLD × DataMites** (Data Science for Beginners **98/100** `FSP/2026/12/10664439` · Artificial Intelligence Engineer AIE **85/100** `FSP/2026/12/10664307`) · NASSCOM Experiential Learning (81/100) · 3× ISRO/IIRS · NPTEL Elite (IIT Kharagpur, 70%) · SmartBridge × APSCHE (240 hrs) · DataMites · Exposys Data Labs · Cognifyz Technologies · Codveda Technologies · AMDOX Technologies · SkillDzire × AICTE · Edu-versity × SunAmps · IBM SkillsBuild · IBM Data Science (Coursera) · Google Data Analytics (Coursera) · Cisco CCNA (ITN & SRWE) & IoT
+## Credentials & Internships (23 Verified)
+**2× NASSCOM FutureSkills Prime GOLD × DataMites** (Data Science for Beginners **98/100** `FSP/2026/12/10664439` · Artificial Intelligence Engineer AIE **85/100** `FSP/2026/12/10664307`) · NASSCOM Experiential Learning (81/100) · 3× ISRO/IIRS · NPTEL Elite (IIT Kharagpur, 70%) · SmartBridge × APSCHE (240 hrs) · DataMites · [Exposys Data Labs (Apr 2026)](https://shiva9555.github.io/kuruva-siva/assets/exposys-data-labs-software-dev-internship.pdf) · Cognifyz Technologies · Codveda Technologies · AMDOX Technologies · SkillDzire × AICTE · Edu-versity × SunAmps · IBM SkillsBuild · IBM Data Science (Coursera) · Google Data Analytics (Coursera) · Cisco CCNA (ITN & SRWE) & IoT
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/kuruva-siva/) · [GitHub (@Shiva9555)](https://github.com/Shiva9555) · [YouTube (@KuruvaSivaDataScience)](https://youtube.com/@KuruvaSivaDataScience) · [Instagram (@datascienceskuruvasiva)](https://instagram.com/datascienceskuruvasiva) · [X (@datasciencesiva)](https://x.com/datasciencesiva) · [Facebook](https://facebook.com/profile.php?id=61598116626157) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
